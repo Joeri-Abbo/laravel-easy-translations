@@ -23,7 +23,7 @@
   },
   "homepage": "https://github.com/Joeri-Abbo/laravel-easy-translations#readme",
   "devDependencies": {
-    "@babel/core": "^7.29.16",
+    "@babel/core": "^7.29.17",
     "@babel/preset-env": "^7.29.14",
     "autoprefixer": "^10.7.1",
     "babel-loader": "^10.1.1",
